@@ -1,0 +1,8 @@
+#Goal
+bool enable
+---
+#Result
+bool finish
+---
+#feedback
+uint32 state
