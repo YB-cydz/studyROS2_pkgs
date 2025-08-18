@@ -7,8 +7,8 @@ class fac_client(Node):
         super().__init__(name)
         self.get_logger().info(f"successfully create {name}")
         self.fac_client_ = self.create_client(Factorial, "calculate_factorial")
-    def response_cb(self, response):
-        result = response.result()
+    def response_cb(self, response_future):
+        result = response_future.result()
         self.get_logger().info(f"result [{result}]")
     def send_request(self, n):
         request = Factorial.Request()
